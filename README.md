@@ -14,6 +14,7 @@
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| [**Liquid Glass**](https://github.com/tombanaszek1-sketch/liquid-glass-skill) | Skill for Claude Code and other coding agents that builds Apple-style Liquid Glass for websites: real refraction instead of CSS blur. `/plugin marketplace add tombanaszek1-sketch/liquid-glass-skill` | WebGL2, JavaScript |
 | [**Task Manager+**](https://github.com/tombanaszek1-sketch/TaskManagerPlus) | Task manager for Windows 10/11 that shows which apps use your CPU, GPU, RAM, disk and network. [Download](https://github.com/tombanaszek1-sketch/TaskManagerPlus/releases/latest) or `winget install TaskManagerPlus.TaskManagerPlus` | .NET, WebView2, Next.js |
 
 <br />
