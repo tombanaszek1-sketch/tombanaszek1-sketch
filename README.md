@@ -1,48 +1,38 @@
 <p align="center">
-  <a href="https://tomb-bio.vercel.app">
-    <img src="assets/bio-preview.jpg" alt="Preview of my bio page: profile, links and music" width="460" />
-  </a>
+  <img src="assets/banner.webp" alt="The name Tom.b in chrome balloon letters standing in a lake in front of snowy mountains" width="100%" />
 </p>
 
 <h3 align="center">Hey, I'm Tom</h3>
 
 <p align="center">
-  Full stack developer from Germany. I build web apps, mobile apps, Java plugins and mods, and Discord bots.
-</p>
-
-<p align="center">
-  <a href="https://tomb-bio.vercel.app"><img src="https://img.shields.io/badge/Bio-Links_%26_Music-e8b04b?style=flat-square&labelColor=18181b" alt="Bio" /></a>
-  <a href="https://antiprojects.de"><img src="https://img.shields.io/badge/Website-antiprojects.de-e8b04b?style=flat-square&labelColor=18181b" alt="Website antiprojects.de" /></a>
-  <a href="https://www.bierdex.app"><img src="https://img.shields.io/badge/App-Bierdex-e8b04b?style=flat-square&labelColor=18181b" alt="App Bierdex" /></a>
+  Developer from Germany. I build Minecraft plugins and mods, Discord bots, web apps and Windows tools, and I script 3D scenes and short videos.
 </p>
 
 <br />
 
-### Live
+### Open source
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [**Bierdex**](https://www.bierdex.app) | Collect and rate the beers you drink, on the web and as an Android app | Next.js, Capacitor |
-| [**Antiprojects**](https://antiprojects.de) | My site for web design and development work | Next.js, Tailwind |
-| [**Task Manager+**](https://github.com/tombanaszek1-sketch/TaskManagerPlus) | Open-source task manager for Windows that shows which apps use your CPU, GPU, RAM, disk and network. [Download](https://github.com/tombanaszek1-sketch/TaskManagerPlus/releases/latest) | .NET, WebView2, Next.js |
+| [**Task Manager+**](https://github.com/tombanaszek1-sketch/TaskManagerPlus) | Task manager for Windows 10/11 that shows which apps use your CPU, GPU, RAM, disk and network. [Download](https://github.com/tombanaszek1-sketch/TaskManagerPlus/releases/latest) or `winget install TaskManagerPlus.TaskManagerPlus` | .NET, WebView2, Next.js |
 
 <br />
 
 ### What I work on
 
-- **Web apps and sites** with TypeScript, React and Next.js, from landing pages to internal dashboards
-- **Mobile apps** for Android, built from the same web stack and shipped as real offline apps
-- **Minecraft in Java**: server plugins and mods, from small utilities to full gameplay systems
-- **Discord bots** in Node.js for communities: tickets, onboarding, moderation
-- **Tools and experiments**: automation scripts, AI-assisted tooling, 3D and game prototypes
+- **Minecraft**: Paper plugins for my own server network (Skyblock, BedWars, economy, battle pass, staff tools), Fabric mods, Blockbench models and resource packs
+- **Discord bots** in Node.js for communities: tickets, onboarding, moderation, server setup
+- **Web apps** with TypeScript, React and Next.js: dashboards, admin consoles, landing pages and browser games
+- **Desktop and mobile**: Windows tools with .NET and Electron, Android apps in Kotlin and Capacitor that run offline
+- **3D and video**: Blender and Unreal scenes built from Python scripts, Remotion and FFmpeg pipelines for short videos
 
-<sub>Most repositories are private. The projects above are the ones you can try yourself.</sub>
+<sub>Most of my repositories are private.</sub>
 
 <br />
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,java,python,vercel,cloudflare,linux,blender,unreal&perline=12" alt="TypeScript, React, Next.js, Tailwind, Node.js, Java, Python, Vercel, Cloudflare, Linux, Blender, Unreal Engine" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,java,kotlin,python,cs,electron,threejs,docker,linux,blender,unreal&perline=15" alt="TypeScript, React, Next.js, Tailwind, Node.js, Java, Kotlin, Python, C#, Electron, Three.js, Docker, Linux, Blender, Unreal Engine" />
 
 <br />
 
