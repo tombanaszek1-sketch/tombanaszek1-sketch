@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="The name Tom.b in chrome balloon letters standing in a lake in front of snowy mountains" width="100%" />
+  <a href="https://tomb-bio.pages.dev"><img src="assets/banner.webp" alt="The name Tom.b in chrome balloon letters standing in a lake in front of snowy mountains" width="100%" /></a>
 </p>
 
 <h3 align="center">Hey, I'm Tom</h3>
@@ -40,6 +40,7 @@
 ### Contact
 
 <p>
+  <a href="https://tomb-bio.pages.dev"><img src="https://img.shields.io/badge/Bio-tomb--bio.pages.dev-8fd0ff?style=flat-square&labelColor=18181b" alt="Bio page" /></a>
   <img src="https://img.shields.io/badge/Discord-tomttb14-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=18181b" alt="Discord tomttb14" />
   <a href="https://www.instagram.com/t0mssnn/"><img src="https://img.shields.io/badge/Instagram-t0mssnn-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=18181b" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@tomttb14"><img src="https://img.shields.io/badge/TikTok-tomttb14-f4f4f5?style=flat-square&logo=tiktok&logoColor=white&labelColor=18181b" alt="TikTok" /></a>
